@@ -36,6 +36,8 @@ class FakeBemaFiClient implements BemaFiClient {
   int zResult = 1;
   int datosResult = 1;
   String datosRaw = 'COO Inicial: 100\nGran Total: 250,00';
+  int cuponResult = 1;
+  String cuponRaw = '00000123';
 
   int closeCalls = 0;
 
@@ -80,7 +82,7 @@ class FakeBemaFiClient implements BemaFiClient {
 
   @override
   ({int codigo, String valor}) numeroCupon({int bufferSize = 32}) =>
-      (codigo: 1, valor: '000001');
+      (codigo: cuponResult, valor: cuponRaw);
 
   @override
   ({int codigo, String valor}) numeroSerie({int bufferSize = 64}) =>
@@ -150,6 +152,64 @@ void main() {
     expect(report.codigoRetorno, 1);
     expect(report.fields['coo_inicial'], '100');
     expect(report.fields['gran_total'], '250,00');
+    expect(client.closeCalls, 1);
+  });
+
+  test('facturarSimple devuelve numero de factura', () {
+    final client = FakeBemaFiClient()..cuponRaw = '00000987';
+    final ini = FakeIni();
+    final service = FiscalService(client: client, ini: ini);
+
+    final result = service.facturarSimple(
+      rif: 'J123456789',
+      nombre: 'Cliente Demo',
+      direccion: 'Direccion Demo',
+      codigo: 'A1',
+      descripcion: 'Producto',
+      alicuota: '16,00',
+      tipoCantidad: 'I',
+      cantidad: '1,000',
+      casasDecimales: 3,
+      valorUnitario: '100,00',
+      formaPago: '01',
+      valorPago: '100,00',
+    );
+
+    expect(result.codigoRetorno, 1);
+    expect(result.numeroDocumento, '987');
+    expect(result.codigoConsultaNumero, 1);
+    expect(result.rawNumeroDocumento, '00000987');
+    expect(client.closeCalls, 1);
+  });
+
+  test('emitirNotaDeCredito devuelve numero del documento', () {
+    final client = FakeBemaFiClient()..cuponRaw = '00000456';
+    final ini = FakeIni();
+    final service = FiscalService(client: client, ini: ini);
+
+    final result = service.emitirNotaDeCredito(
+      nombre: 'Cliente Demo',
+      rif: 'J123456789',
+      direccion: 'Direccion Demo',
+      serialImpresoraOriginal: 'Z1F1234567',
+      nroFacturaOriginal: '00000123',
+      fechaOriginal: '140426',
+      horaOriginal: '093500',
+      textoAdicional: 'REFERENCIA',
+      codigo: 'NC1',
+      descripcion: 'Devolucion',
+      alicuota: '16,00',
+      tipoCantidad: 'I',
+      cantidad: '1,000',
+      casasDecimales: 3,
+      valorUnitario: '100,00',
+      formaPago: '01',
+      valorPago: '100,00',
+    );
+
+    expect(result.codigoRetorno, 1);
+    expect(result.numeroDocumento, '456');
+    expect(result.codigoConsultaNumero, 1);
     expect(client.closeCalls, 1);
   });
 

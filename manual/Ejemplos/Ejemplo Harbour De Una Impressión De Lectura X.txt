@@ -1,0 +1,16 @@
+#include "dll.ch"
+	 
+If File("BemaFI32.dll")
+      hDll:=DllLoad("BemaFI32.dll")
+Else
+      MsgStop("Error al cargar BemaFI32.dll")
+      return .f.
+EndIf
+	 
+nRetVal := DllCall(hDll,DLL_OSAPI,"Bematech_FI_LecturaX")
+
+// o con parametros:
+
+nRetVal := DllCall(hDll,DLL_OSAPI,"Bematech_FI_LecturaMemoriaFiscalFecha",fecha_inicial,fecha_final)
+
+hDll:=DllUnLoad("BemaFI32.dll")

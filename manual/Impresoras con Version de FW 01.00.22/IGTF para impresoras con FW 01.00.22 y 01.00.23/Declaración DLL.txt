@@ -1,0 +1,29 @@
+Declaración de llamada al .DLL en BEMAFI32.DLL (5.4.1.38)
+Public Declare Function Bematech_FI_IniciaCierreCupon Lib "BEMAFI32.DLL" (ByVal IncrementoDescuento As String, ByVal TipoIncrementoDescuento As String, ByVal ValorIncrementoDescuento As String) As Integer
+
+Declaración de llamada al .DLL en BEMAFI32.DLL (5.4.1.40)
+'*** RBP27-03-2022
+'// Declaracion anexada para el nueva BEMAFI32.DLL para el manejo del IGTF
+'// Nota : Revisar Nombre de la Variable en la llamada al .DLL
+
+Public Declare Function Bematech_FI_IniciaCierreCuponIGTF Lib "BEMAFI32.DLL" (ByVal ValorIGTF As String) As Integer
+
+
+
+
+
+Utilización en Codigo
+
+    '*** RBP 27-03-2022
+    '// Determinar si se va a hacer el Inicio de Cierre de Cupón con o sin IGTF
+   MontoCobradoUSD =  "4,36"
+   If HayIGTF Then
+       MontoCobradoUSD = Replace(MontoCobradoUSD, ",", ".")
+       If CDbl(MontoCobradoUSD) = 0 Then
+          Retorno = Bematech_FI_IniciaCierreCuponIGTF(0)    '//Sin IGTF
+       Else
+          Retorno = Bematech_FI_IniciaCierreCuponIGTF(MontoCobradoUSD)  '//Con IGTF
+       End If
+    Else
+       Retorno = Bematech_FI_IniciaCierreCupon("A", "%", "0")
+    End If

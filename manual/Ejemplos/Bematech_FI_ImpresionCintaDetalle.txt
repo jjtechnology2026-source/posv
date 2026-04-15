@@ -1,0 +1,18 @@
+Nombre de la función: Bematech_FI_ImpresionCintaDetalle
+
+Parámetros:
+
+cTipoDownload: STRING con el tipo de la impresion. Donde: 
+"0" (cero): impresion total. 
+"1" (uno): impresion por fecha. 
+"2" (dos): impresion por COO. 
+
+cDatoInicial: STRING con la fecha o COO inicial (fecha con formato DDMMAA o DDMMAA, COO com hasta 6 dígitos). 
+
+cDatoFinal: STRING con la fecha o COO final (fecha con formato DDMMAA o DDMMAA, COO con hasta 6 dígitos). 
+
+cUsuario: STRING con el número de orden del propietario de la impresora fiscal. Por ejemplo: "cUsuario=1" para el primer usuario. El COO de los cupones será diferente para cada propietario.
+
+Prototipo de la funcion en Delphi:
+
+function Bematech_FI_ImpresionCintaDetalle( cTipoImpresion: string; cParametroInicial: string; cParametroFinal: string; cUsuarioECF: string ): Integer; StdCall; External 'BEMAFI32.DLL';

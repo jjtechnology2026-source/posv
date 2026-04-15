@@ -1,0 +1,118 @@
+La función Bematech_FI_IniciaCierreCuponIGTF tiene que ser usada de la siguiente forma.        
+
+ 
+
+Bematech_FI_IniciaCierreCuponIGTF       
+
+ 
+Inicia el cierre del cupon con IGTF
+
+ 
+
+Parámetros:
+
+ 
+
+Flag: STRING hasta 13 caracteres con el monto a ser calculado el IGTF 
+
+ 
+
+Posibles retornos de la Función (INT):
+ 
+
+0: Error de comunicación.
+
+1: OK.
+
+-2: Parámetro inválido en la función.
+
+-3: Alícuota no programada.
+
+-4: El archivo de inicialización BemaFI32.ini no fue encontrado en el directorio de sistema del Windows.
+
+-5: Error al abrir la puerta de comunicación.
+
+-27: Status de la impresora diferente de 6,0,0 (ACK, ST1 y ST2).
+
+ 
+
+Ejemplo en C/C++
+
+ 
+
+iRetorno = Bematech_FI_IniciaCierreCuponIGTF(“0”)  //Sin IGTF
+ 
+
+iRetorno = Bematech_FI_IniciaCierreCuponIGTF(“85,00”)  //Con IGTF
+ 
+
+La función Bematech_FI_VerificaTotalizadoresParciales debe ser usada de la siguiente forma:
+
+ 
+
+Parámetro:
+
+ 
+
+Totalizadores: Variable string con el tamaño de 445 posiciones para recibir los totalizadores parciales registrados.
+ 
+
+
+Posibles retornos de la Función (INT):
+ 
+
+0: Error de comunicación.
+
+1: OK.
+
+-2: Parámetro inválido en la función.
+
+-3: Alícuota no programada.
+
+-4: El archivo de inicialización BemaFI32.ini no fue encontrado en el directorio de sistema del Windows.
+
+-5: Error al abrir la puerta de comunicación.
+
+-27: Status de la impresora diferente de 6,0,0 (ACK, ST1 y ST2).
+
+ 
+
+Ejemplo en C
+
+ 
+
+char cTotalizadoresParciais[445];
+int iRetorno;
+iRetorno = Bematech_FI_VerificaTotalizadoresParciais(cTotalizadoresParciais);
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Declaración de llamada al .DLL en BEMAFI32.DLL (5.4.1.38)
+Public Declare Function Bematech_FI_IniciaCierreCupon Lib "BEMAFI32.DLL" (ByVal IncrementoDescuento As String, ByVal TipoIncrementoDescuento As String, ByVal ValorIncrementoDescuento As String) As Integer
+
+Declaración de llamada al .DLL en BEMAFI32.DLL (5.4.1.40)
+'*** RBP27-03-2022
+'// Declaracion anexada para el nueva BEMAFI32.DLL para el manejo del IGTF
+'// Nota : Revisar Nombre de la Variable en la llamada al .DLL
+
+Public Declare Function Bematech_FI_IniciaCierreCuponIGTF Lib "BEMAFI32.DLL" (ByVal ValorIGTF As String) As Integer
+
+
+
+
+
+Utilización en Codigo
+
+    '*** RBP 27-03-2022
+    '// Determinar si se va a hacer el Inicio de Cierre de Cupón con o sin IGTF
+   MontoCobradoUSD =  "4,36"
+   If HayIGTF Then
+       MontoCobradoUSD = Replace(MontoCobradoUSD, ",", ".")
+       If CDbl(MontoCobradoUSD) = 0 Then
+          Retorno = Bematech_FI_IniciaCierreCuponIGTF(0)    '//Sin IGTF
+       Else
+          Retorno = Bematech_FI_IniciaCierreCuponIGTF(MontoCobradoUSD)  '//Con IGTF
+       End If
+    Else
+       Retorno = Bematech_FI_IniciaCierreCupon("A", "%", "0")
+    End If

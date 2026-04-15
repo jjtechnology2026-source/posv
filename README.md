@@ -54,8 +54,16 @@ Si `BemaFI32.ini` no existe, el demo lo instala automaticamente con una plantill
 
 - `BemaFi64`: cliente FFI directo de la DLL.
 - `BemaFiIni`: lectura/escritura de `BemaFI32.ini` (incluye cambio de puerto e instalacion automatica si falta).
-- `FiscalService`: flujo de negocio (conexion, venta simple y reporte Z).
+- `FiscalService`: flujo de negocio (conexion, venta simple, nota de credito y reporte Z).
 - `ZReportParser`: parser de salida para obtener campos estructurados.
+
+## Resultados estructurados de documentos
+
+- `facturarSimple(...)` retorna `FiscalDocumentResult` con `codigoRetorno` y `numeroDocumento`.
+- `emitirNotaDeCredito(...)` retorna `FiscalDocumentResult` con el numero del documento generado.
+- `ventaSimple(...)` se mantiene por compatibilidad y devuelve solo `codigoRetorno`.
+
+El numero del documento se consulta con `Bematech_FI_NumeroCupon` despues de cerrar exitosamente el comprobante.
 
 ## Reporte Z estructurado
 

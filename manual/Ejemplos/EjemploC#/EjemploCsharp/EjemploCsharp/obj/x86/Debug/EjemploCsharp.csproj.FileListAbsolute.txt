@@ -1,0 +1,40 @@
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\EjemploCsharp.exe
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\EjemploCsharp.pdb
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\es-VE\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\es\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\pt-BR\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\pt\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.csprojAssemblyReference.cache
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.resources
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.es-VE.resources
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.es.resources
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.pt-BR.resources
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.pt.resources
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.csproj.GenerateResource.cache
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.csproj.CoreCompileInputs.cache
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\es-VE\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\es\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\pt-BR\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\pt\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.exe
+E:\Projetos\Bematech Venezuela\Biblioteca De Integracion Bematech - Enero 2020 (Actualizados)\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.pdb
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\EjemploCsharp.exe
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\EjemploCsharp.pdb
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\es-VE\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\es\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\pt-BR\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\bin\x86\Debug\pt\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.csprojAssemblyReference.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.es-VE.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.es.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.pt-BR.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.Form1.pt.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.csproj.GenerateResource.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.csproj.CoreCompileInputs.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\es-VE\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\es\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\pt-BR\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\pt\EjemploCsharp.resources.dll
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.exe
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploC#\EjemploCsharp\EjemploCsharp\obj\x86\Debug\EjemploCsharp.pdb

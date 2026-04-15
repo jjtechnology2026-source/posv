@@ -1,0 +1,40 @@
+Aquí te envío la información que necesitas para el desarrollo, debes copiar el Dll en el directorio de la aplicación y el INI en el system32
+ 
+Lo que debes usar básicamente es:
+ 
+    anulacupon (por seguridad) 
+    chequeo del papel (si hay y si esta por terminar (monitoreamiento del papel))
+    abrir comprobante (con o sin informacion del cleinte)
+    vender articulos
+    inicia cierre comprobante
+    formas de pago
+    cierre comprobante
+ 
+Es decir:
+ 
+    anulacion
+    Chequeo del papel1900
+ 
+    Bematech_FI_AbreComprobanteDeVenta(cRIF,cNombre) o 
+    Bematech_FI_AbreComprobanteDeVentaEx(CRIF,cNombre,cDireccion)
+ 
+    Bematech_FI_VendeArticulo("123", "Pluma", "1200", "I", " 10", 2, "0,25", "%", "0000") 
+        si no envías el codigo y la cantidad es 1, se imprime el item en una linea, para excentos debes enviar II
+ 
+    Bematech_FI_IniciaCierreCupon("A", "%", "0000") 
+            si envias parametro I, es un incremento excento tipo 10% de servicio
+ 
+    Bematech_FI_EfectuaFormaPago("Tarjeta VISA", "50,00")  
+        asegurate de que cuando sea en efectivo pongas "Efectivo" asi tal cual
+ 
+    Bematech_FI_FinalizarCierreCupon("Gracias,vuelva siempre !!!")
+ 
+ 
+Debes asegurarte despues de cada comando si se ejecuto o no para poder tener el control de la situación, recuerda que si el ticket no es impreso no deberias guardar la transaccion en tu sistema
+ 
+Hay otras funciones útiles que puedes usar, todas las puedes ver en el Help.
+ 
+Yo recomiendo antes de comenzar un ticket hacer un Bematech_FI_AnulaCupon() para evitar que haya quedado un ticket abierto y genere inconvenientes.
+ 
+
+ 

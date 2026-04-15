@@ -1,0 +1,35 @@
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscal.vbproj.ResolveComReference.cache
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\ResolveAssemblyReference.cache
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmAbreComprobanteNoFiscalVinculado.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmEfectuaFormaPago.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmEmpiezaCierreCupon.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmFinalizaCierreCupon.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmInformeGerencial.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmMain.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmProgramaAlicuota.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmSangria.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmSuprimento.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmUtilizaComprobante.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmVendeArticulo.resources
+C:\Bematech\Bemafi32.dll America Latina\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscal.vbproj.GenerateResource.Cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscal.vbprojAssemblyReference.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscal.vbproj.ResolveComReference.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmAbreComprobanteNoFiscalVinculado.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmEfectuaFormaPago.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmEmpiezaCierreCupon.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmFinalizaCierreCupon.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmInformeGerencial.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmMain.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmProgramaAlicuota.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmSangria.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmSuprimento.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmUtilizaComprobante.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.frmVendeArticulo.resources
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscal.vbproj.GenerateResource.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscal.vbproj.CoreCompileInputs.cache
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\bin\EjemploFiscalVB.exe
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\bin\EjemploFiscalVB.pdb
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\bin\EjemploFiscalVB.xml
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.exe
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.xml
+E:\Projetos\Bematech Venezuela\Biblioteca de Integracion Bematech\Ejemplos\EjemploVB\EjemploFiscalVB.NET\obj\Debug\EjemploFiscalVB.pdb
