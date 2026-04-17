@@ -20,6 +20,40 @@ class FiscalDocumentResult {
       numeroDocumento != null && numeroDocumento!.isNotEmpty;
 }
 
+class NonFiscalDocumentResult {
+  const NonFiscalDocumentResult({
+    required this.codigoRetorno,
+    required this.processedLines,
+  });
+
+  final int codigoRetorno;
+  final int processedLines;
+
+  int get lineasProcesadas => processedLines;
+
+  bool get ok => codigoRetorno == 1;
+}
+
+class NonFiscalLine {
+  const NonFiscalLine({required this.description});
+
+  final String description;
+}
+
+class NonFiscalDocumentRequest {
+  const NonFiscalDocumentRequest({
+    required this.formaPago,
+    required this.valor,
+    required this.numeroCuponVinculado,
+    required this.lines,
+  });
+
+  final String formaPago;
+  final String valor;
+  final String numeroCuponVinculado;
+  final List<NonFiscalLine> lines;
+}
+
 class FiscalService {
   FiscalService({
     required BemaFiClient client,
@@ -233,6 +267,69 @@ class FiscalService {
     } finally {
       _client.cierraPuertaSerial();
     }
+  }
+
+  NonFiscalDocumentResult emitirDocumentoNoFiscal(
+    NonFiscalDocumentRequest request,
+  ) {
+    final open = _client.abrePuertaSerial();
+    if (open != 1) {
+      return NonFiscalDocumentResult(codigoRetorno: open, processedLines: 0);
+    }
+
+    try {
+      var ret = _client.abreComprobanteNoFiscalVinculado(
+        formaPago: request.formaPago,
+        valor: request.valor,
+        numeroCuponVinculado: request.numeroCuponVinculado,
+      );
+      if (ret != 1) {
+        return NonFiscalDocumentResult(codigoRetorno: ret, processedLines: 0);
+      }
+
+      var processedLines = 0;
+      for (final line in request.lines) {
+        ret = _client.imprimeComprobanteNoFiscalVinculado(line.description);
+        if (ret != 1) {
+          return NonFiscalDocumentResult(
+            codigoRetorno: ret,
+            processedLines: processedLines,
+          );
+        }
+        processedLines++;
+      }
+
+      ret = _client.cierraComprobanteNoFiscalVinculado();
+      return NonFiscalDocumentResult(
+        codigoRetorno: ret,
+        processedLines: processedLines,
+      );
+    } finally {
+      _client.cierraPuertaSerial();
+    }
+  }
+
+  NonFiscalDocumentResult imprimirDocumentoNoFiscal(
+    NonFiscalDocumentRequest request,
+  ) =>
+      emitirDocumentoNoFiscal(request);
+
+  NonFiscalDocumentResult imprimirDocumentoNoFiscalDePrueba({
+    required String formaPago,
+    required String valor,
+    required String numeroCuponVinculado,
+    required List<String> lineas,
+  }) {
+    return emitirDocumentoNoFiscal(
+      NonFiscalDocumentRequest(
+        formaPago: formaPago,
+        valor: valor,
+        numeroCuponVinculado: numeroCuponVinculado,
+        lines: lineas
+            .map((linea) => NonFiscalLine(description: linea))
+            .toList(growable: false),
+      ),
+    );
   }
 
   ZReport ejecutarReporteZEstructurado() {

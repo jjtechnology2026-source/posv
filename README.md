@@ -29,6 +29,12 @@ Para cambiar el puerto serial antes de ejecutar el flujo:
 dart run bin/demo_fiscal.dart COM7
 ```
 
+Para ejecutar una prueba de documento no fiscal vinculado:
+
+```powershell
+dart run bin/demo_fiscal.dart COM7 nonfiscal
+```
+
 Esto actualiza `Puerta=COM7` en BemaFI32.ini.
 
 Si `BemaFI32.ini` no existe, el demo lo instala automaticamente con una plantilla minima y puerto por defecto (`COM4`) o el puerto que pases por argumento.
@@ -44,6 +50,10 @@ Si `BemaFI32.ini` no existe, el demo lo instala automaticamente con una plantill
 - Bematech_FI_IniciaCierreCuponIGTF
 - Bematech_FI_EfectuaFormaPago
 - Bematech_FI_FinalizarCierreCupon
+- Bematech_FI_AbreNotaDeCredito
+- Bematech_FI_AbreComprobanteNoFiscalVinculado
+- Bematech_FI_ImprimeComprobanteNoFiscalVinculado
+- Bematech_FI_CierraComprobanteNoFiscalVinculado
 - Bematech_FI_LecturaX
 - Bematech_FI_ReduccionZ
 - Bematech_FI_NumeroSerie
@@ -61,9 +71,37 @@ Si `BemaFI32.ini` no existe, el demo lo instala automaticamente con una plantill
 
 - `facturarSimple(...)` retorna `FiscalDocumentResult` con `codigoRetorno` y `numeroDocumento`.
 - `emitirNotaDeCredito(...)` retorna `FiscalDocumentResult` con el numero del documento generado.
+- `emitirDocumentoNoFiscal(...)` acepta `NonFiscalDocumentRequest` como firma homologada.
+- `imprimirDocumentoNoFiscal(...)` y `imprimirDocumentoNoFiscalDePrueba(...)` se mantienen como aliases compatibles.
+- `imprimirDocumentoNoFiscalDePrueba(...)` retorna `NonFiscalDocumentResult` con el codigo final y la cantidad de lineas procesadas.
 - `ventaSimple(...)` se mantiene por compatibilidad y devuelve solo `codigoRetorno`.
 
 El numero del documento se consulta con `Bematech_FI_NumeroCupon` despues de cerrar exitosamente el comprobante.
+
+## Documento no fiscal de prueba
+
+Si necesitas validar integracion sin emitir una factura completa, el servicio ahora expone un flujo de comprobante no fiscal vinculado:
+
+```dart
+final result = service.emitirDocumentoNoFiscal(
+	const NonFiscalDocumentRequest(
+		formaPago: '01',
+		valor: '000000001000',
+		numeroCuponVinculado: '00000123',
+		lines: <NonFiscalLine>[
+			NonFiscalLine(description: 'DOCUMENTO NO FISCAL DE PRUEBA'),
+			NonFiscalLine(description: 'SEGUNDA LINEA DE PRUEBA'),
+		],
+	),
+);
+
+print(result.codigoRetorno);
+print(result.processedLines);
+```
+
+Este flujo usa `Bematech_FI_AbreComprobanteNoFiscalVinculado`, imprime cada linea y cierra el comprobante. Es util para probar comunicacion, formato y cierre desde Dart sin reconstruir el proceso a mano.
+
+La matriz sugerida para validacion real de hardware esta en `MATRIZ_PRUEBAS_DOCUMENTO_NO_FISCAL.md` en la raiz del workspace.
 
 ## Reporte Z estructurado
 

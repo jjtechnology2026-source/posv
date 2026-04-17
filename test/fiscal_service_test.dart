@@ -4,13 +4,18 @@ import 'package:posv/fiscal_service.dart';
 import 'package:test/test.dart';
 
 class FakeBemaFiClient implements BemaFiClient {
+  int nonFiscalOpenResult = 1;
+  int nonFiscalPrintResult = 1;
+  int nonFiscalCloseResult = 1;
+  final List<String> nonFiscalLines = <String>[];
+
   @override
   int abreComprobanteNoFiscalVinculado({
     required String formaPago,
     required String valor,
     required String numeroCuponVinculado,
   }) =>
-      1;
+      nonFiscalOpenResult;
 
   @override
   int abreNotaDeCredito({
@@ -26,10 +31,14 @@ class FakeBemaFiClient implements BemaFiClient {
       1;
 
   @override
-  int cierraComprobanteNoFiscalVinculado() => 1;
+  int cierraComprobanteNoFiscalVinculado() => nonFiscalCloseResult;
 
   @override
-  int imprimeComprobanteNoFiscalVinculado(String linea) => 1;
+  int imprimeComprobanteNoFiscalVinculado(String linea) {
+    nonFiscalLines.add(linea);
+    return nonFiscalPrintResult;
+  }
+
   int openResult = 1;
   int verifyResult = 1;
   int ventaResult = 1;
@@ -211,6 +220,48 @@ void main() {
     expect(result.numeroDocumento, '456');
     expect(result.codigoConsultaNumero, 1);
     expect(client.closeCalls, 1);
+  });
+
+  test('imprimirDocumentoNoFiscalDePrueba procesa todas las lineas', () {
+    final client = FakeBemaFiClient();
+    final ini = FakeIni();
+    final service = FiscalService(client: client, ini: ini);
+
+    final result = service.imprimirDocumentoNoFiscalDePrueba(
+      formaPago: '01',
+      valor: '000000001000',
+      numeroCuponVinculado: '00000123',
+      lineas: const <String>[
+        'DOCUMENTO NO FISCAL DE PRUEBA',
+        'SEGUNDA LINEA',
+      ],
+    );
+
+    expect(result.ok, isTrue);
+    expect(result.lineasProcesadas, 2);
+    expect(client.nonFiscalLines, hasLength(2));
+    expect(client.closeCalls, 1);
+  });
+
+  test('emitirDocumentoNoFiscal usa request homologado', () {
+    final client = FakeBemaFiClient();
+    final ini = FakeIni();
+    final service = FiscalService(client: client, ini: ini);
+
+    final result = service.emitirDocumentoNoFiscal(
+      const NonFiscalDocumentRequest(
+        formaPago: '01',
+        valor: '000000001000',
+        numeroCuponVinculado: '00000123',
+        lines: <NonFiscalLine>[
+          NonFiscalLine(description: 'DOCUMENTO NO FISCAL'),
+        ],
+      ),
+    );
+
+    expect(result.ok, isTrue);
+    expect(result.processedLines, 1);
+    expect(client.nonFiscalLines, <String>['DOCUMENTO NO FISCAL']);
   });
 
   test('validarConexion retorna error de apertura sin cerrar puerto', () {

@@ -4,6 +4,7 @@ import 'package:posv/fiscal_service.dart';
 
 void main(List<String> args) {
   final defaultPort = args.isNotEmpty ? args.first.toUpperCase() : 'COM4';
+  final mode = args.length > 1 ? args[1].toLowerCase() : 'sale';
   final ini = BemaFiIni('../BemaFI32.ini');
   ini.ensureInstalled(defaultPuerto: defaultPort);
 
@@ -31,6 +32,21 @@ void main(List<String> args) {
 
   final cupon = fi.numeroCupon();
   print('NumeroCupon => codigo=${cupon.codigo}, valor=${cupon.valor}');
+
+  if (mode == 'nonfiscal') {
+    final result = service.imprimirDocumentoNoFiscalDePrueba(
+      formaPago: '01',
+      valor: '000000001000',
+      numeroCuponVinculado: '00000123',
+      lineas: const <String>[
+        'DOCUMENTO NO FISCAL DE PRUEBA',
+        'SEGUNDA LINEA DE PRUEBA',
+      ],
+    );
+    print('DocumentoNoFiscal codigo: ${result.codigoRetorno}');
+    print('DocumentoNoFiscal lineas: ${result.lineasProcesadas}');
+    return;
+  }
 
   final retVenta = service.ventaSimple(
     rif: 'V-12345678',
